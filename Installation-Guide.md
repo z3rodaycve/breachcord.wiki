@@ -1,20 +1,3 @@
-_Wiki Contents:_
->  [Bot Creation](#1-bot-creation)<br>
->  ‎ ‎‎ ‎ [1.1‎ - Create Discord Application](#11-create-discord-application)<br>
->  ‎ ‎‎ ‎ [1.2‎ - Create a Discord bot inside of the Discord application](#12-create-a-discord-bot-inside-of-the-discord-application)<br>
->  ‎ ‎‎ ‎ [1.3‎ - Obtaining a Discord Bot token](#13-obtaining-a-discord-bot-token)<br>
->  ‎ ‎‎ ‎ [1.4‎ - Enable Privileged Gateway Intents in your Discord Bot](#14-enable-privileged-gateway-intents-in-your-discord-bot)<br>
->  ‎ ‎‎ ‎ [1.5 - Invite your Discord bot to your server](#15-invite-your-discord-bot-to-your-server)<br><br>
->  [IntelX API](#2-intelx-api)<br>
->  ‎ ‎‎ ‎ [2.1‎ - IntelX Account Registration](#21-intelx-account-registration)<br>
->  ‎ ‎‎ ‎ [2.2‎ - Obtaining IntelX API key](#22-obtaining-intelx-api-key)<br><br>
->  [Bot Installation](#3-bot-installation)<br>
->  ‎ ‎‎ ‎ [3.1 - Forking repository](#31-forking-repository)<br>
->  ‎ ‎‎ ‎ [3.2 - Breachcord installation](#32-breachcord-installation)<br>
->  ‎ ‎‎ ‎ [3.3 - Breachcord configuration](#33-breachcord-configuration)<br><br>
->  [Useful Information](#useful-information)<br>
-<br>
-
 Proper installation of *Breachcord* requires a valid Python installation (**3.10+** or **higher**) and a **Discord account**.
 
 # 1.) Bot Creation

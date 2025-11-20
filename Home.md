@@ -1,1 +1,1 @@
-Welcome to the breachcord wiki!
+Welcome to the *Breachcord Wiki*! Here you can find the *official documentation* for **Breachcord**.
